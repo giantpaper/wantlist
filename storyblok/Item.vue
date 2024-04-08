@@ -3,11 +3,12 @@
 		<figure v-if="blok.Image.filename!==''">
 			<NuxtImg :src="blok.Image.filename" :alt="blok.Image.alt" :class="imgOrientation + ' object-contain mx-auto rounded-md'"
 				provider="storyblok"
-				sizes="300px, 440px, 880px"
-				densities="1x, 2x"
+				sizes="300px md:440px lg:880px"
+				densities="1x 2x"
 				width="440"
 				height="440"
 				fit="in"
+				loading="lazy"
 			/>
 			<figcaption class="text-xs" v-if="blok.Image.copyright">{{ blok.Image.copyright }}</figcaption>
 		</figure>
