@@ -10,7 +10,7 @@
 				<span class="label">Made with love using</span>
 				<ul class="flex links gap-3">
 					<li class="storyblok"><a href="https://www.storyblok.com/" target="_blank" rel="noopener">Storyblok</a></li>
-					<li class="vue"><a href="https://vuejs.org/" target="_blank" rel="noopener">Vue</a></li>
+					<li class="vue"><a href="https://nuxt.com/" target="_blank" rel="noopener">Nuxt</a></li>
 				</ul>
 			</div>
 		</div>
@@ -57,10 +57,10 @@
 				overflow: hidden;
 			}
 			&.storyblok a:before {
-				background-image: url('~/assets/icons/storyblok_logo.png');
+				background-image: url('~/assets/sprites/storyblok_logo.png');
 			}
 			&.vue a:before {
-				background-image: url('~/assets/icons/vue_logo.png');
+				background-image: url('~/assets/sprites/svg/nuxt_logo.svg');
 			}
 		}
 	}
