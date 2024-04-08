@@ -41,8 +41,8 @@
 		position: relative;
 		text-align: center;
 		@media (prefers-reduced-motion: no-preference) {
-			opacity: 0;
-			transform: scale(75%);
+			// opacity: 0;
+			// transform: scale(75%);
 		}
 		@media (min-width: 1024px) {
 			&.portrait {
