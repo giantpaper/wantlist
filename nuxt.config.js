@@ -34,4 +34,9 @@ export default defineNuxtConfig({
 	css: [
 		'~/assets/css/main.scss',
 	],
+	image: {
+		storyblok: {
+			baseURL: 'https://a.storyblok.com'
+		}
+	},
 })

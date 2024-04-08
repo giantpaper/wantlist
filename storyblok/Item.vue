@@ -1,10 +1,13 @@
 <template>
 	<section v-if="!blok.Hide" v-editable="blok" :class="imgOrientation + ' blok item'">
 		<figure v-if="blok.Image.filename!==''">
-			<NuxtImg :src="blok.Image.filename + '/m/880x0/' +filters" :alt="blok.Image.alt" :class="imgOrientation + ' mx-auto'"
-				sizes="300px"
+			<NuxtImg :src="blok.Image.filename" :alt="blok.Image.alt" :class="imgOrientation + ' object-contain mx-auto rounded-md'"
+				provider="storyblok"
+				sizes="300px, 440px, 880px"
+				densities="1x, 2x"
 				width="440"
 				height="440"
+				fit="in"
 			/>
 			<figcaption class="text-xs" v-if="blok.Image.copyright">{{ blok.Image.copyright }}</figcaption>
 		</figure>
@@ -63,7 +66,6 @@
 			display: block;
 			max-width: 100%;
 			height: auto;
-			border-radius: 0.25rem;
 			&.portrait {
 				@media (max-width: 1024px) {
 					max-width: 230px;
