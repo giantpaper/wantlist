@@ -1,7 +1,3 @@
-<script setup>
-	const date = new Date()
-</script>
-
 <template>
 	<footer class="pb-8 text-center">
 		<div class="md:flex md:justify-between">
@@ -16,6 +12,10 @@
 		</div>
 	</footer>
 </template>
+
+<script setup>
+	const date = new Date()
+</script>
 
 <style lang="scss" scoped>
 	footer {
