@@ -1,0 +1,30 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  devtools: { enabled: true },
+	ssr: true,
+	head: {
+		link: [
+			{ rel: 'icon', type: 'x-icon', href: '~/favicon.svg' },
+		],
+	},
+	modules: [
+		['@storyblok/nuxt', { accessToken: '8Jrs5dJ0nBqwrAgzCOSrcAtt' }],
+		['@nuxtjs/google-fonts', {
+			preconnect: true,
+			useStylesheet: true,
+			families: {
+				'Itim': ['400'],
+			},
+			display: 'swap',
+			download: true,
+		}],
+	],
+	postcss: {
+		plugins: {
+			tailwindcss: {},
+		},
+	},
+	css: [
+		'~/assets/css/main.scss',
+	],
+})
