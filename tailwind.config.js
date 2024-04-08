@@ -7,7 +7,7 @@ module.exports = {
 	],
 	theme: {
 		fontFamily: {
-			display: `"Itim",sans-serif`,
+			display: `"Concert One",sans-serif`,
 		},
 	},
 	plugins: [

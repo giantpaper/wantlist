@@ -14,7 +14,7 @@
 		</figure>
 		<div v-if="blok.Image.filename===''" class="img_blank" />
 		<div v-for="p in blok.Description.content" class="flex flex-col justify-stretch">
-			<h3 class="text-lg">{{ blok.Name }}</h3>
+			<h3 class="text-xl font-display">{{ blok.Name }}</h3>
 			<p v-for="q in p.content">{{ q.text }}</p>
 			<p v-if="!blok.Options" class="pricetag_store flex items-center justify-center gap-2">
 				<a v-if="blok.URL.url" :href="blok.URL.url" class="button font-display" target="_blank" rel="noopener noreferer">View Item</a>
@@ -28,7 +28,7 @@
 				<span v-if="blok.Store" class="options__store">On {{ blok.Store }}</span>
 			</p>
 			<ul v-if="blok.Options" class="options no-list flex flex-wrap gap-1 justify-center">
-				<li v-for="option in blok.Options"><a v-if="option.URL.url" :href="option.URL.url" class="button font-display" target="_blank" rel="noopener noreferer">
+				<li v-for="option in blok.Options"><a v-if="option.URL.url" :href="option.URL.url" class="button font-display font-weight text-sm" target="_blank" rel="noopener noreferer">
 					<span v-if="option.PriceTag" class="options__priceTag">${{ option.PriceTag }}</span>
 					<span v-if="option.Store" class="options__store"> on {{ option.Store }}</span>
 					<span v-if="option.Variant" class="options__variant"> for {{ option.Variant }}</span>
@@ -56,7 +56,6 @@
 			}
 		}
 		h3 {
-			font: 700 1.5rem Itim,sans-serif;
 			margin-bottom: 0.125rem;
 		}
 		.priceTag {
@@ -78,14 +77,11 @@
 			aspect-ratio: 230/130;
 		}
 		.button {
-			font-family: Itim, sans-serif;
 			background: mix(blue, green, 35%);
 			color: white;
 			padding: 0.5rem 0.75rem;
 			display: inline-block;
 			text-transform: uppercase;
-			font-weight: bold;
-			font-size: 0.8em;
 			border-radius: 0.25rem;
 		}
 		&:before {

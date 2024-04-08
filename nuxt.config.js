@@ -23,7 +23,7 @@ export default defineNuxtConfig({
 			preconnect: true,
 			useStylesheet: true,
 			families: {
-				'Itim': ['400'],
+				'Concert One': true,
 			},
 			display: 'swap',
 			download: true,
