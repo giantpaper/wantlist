@@ -14,6 +14,7 @@ export default defineNuxtConfig({
 		// manipulate module options
 	},
 	modules: [
+		'@nuxt/image',
 		['@storyblok/nuxt', { accessToken: '8Jrs5dJ0nBqwrAgzCOSrcAtt' }],
 		['@nuxtjs/google-fonts', {
 			preconnect: true,
