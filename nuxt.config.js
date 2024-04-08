@@ -2,13 +2,15 @@
 export default defineNuxtConfig({
   devtools: { enabled: true },
 	ssr: true,
-	head: {
-		htmlAttrs: {
-			lang: 'en'
+	app: {
+		head: {
+			htmlAttrs: {
+				lang: 'en'
+			},
+			link: [
+				{ rel: 'icon', type: 'x-icon', href: '~/favicon.svg' },
+			],
 		},
-		link: [
-			{ rel: 'icon', type: 'x-icon', href: '~/favicon.svg' },
-		],
 	},
 	buildModules: [
 		'@nuxtjs/svg-sprite',
