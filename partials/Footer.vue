@@ -57,7 +57,7 @@
 				overflow: hidden;
 			}
 			&.storyblok a:before {
-				background-image: url('~/assets/sprites/storyblok_logo.png');
+				background-image: url('~/assets/sprites/svg/storyblok_logo.svg');
 			}
 			&.vue a:before {
 				background-image: url('~/assets/sprites/svg/nuxt_logo.svg');
