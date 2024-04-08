@@ -1,8 +1,8 @@
 <template>
 	<section v-if="!blok.Hide" v-editable="blok" :class="imgOrientation + ' blok item'">
 		<figure v-if="blok.Image.filename!==''">
-			<img :src="blok.Image.filename + '/m/440x0/'" :alt="blok.Image.alt" :class="imgOrientation + ' mx-auto'"
-				:srcset="blok.Image.filename + '/m/880x0/ 2x'"
+			<img :src="blok.Image.filename + '/m/440x0/' +filters" :alt="blok.Image.alt" :class="imgOrientation + ' mx-auto'"
+				:srcset="blok.Image.filename + '/m/880x0/' +filters+' 2x'"
 				width="440"
 				height="440"
 			/>
@@ -136,6 +136,8 @@ const props = defineProps({
 		required: true,
 	},
 })
+
+const filters = '/filters:quality(70)'
 
 // Get image orientation
 let imgD = props.blok.Image.filename.match(/([0-9]+)x([0-9]+)/);
