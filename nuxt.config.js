@@ -7,6 +7,12 @@ export default defineNuxtConfig({
 			{ rel: 'icon', type: 'x-icon', href: '~/favicon.svg' },
 		],
 	},
+	buildModules: [
+		'@nuxtjs/svg-sprite',
+	],
+	svgSprite: {
+		// manipulate module options
+	},
 	modules: [
 		['@storyblok/nuxt', { accessToken: '8Jrs5dJ0nBqwrAgzCOSrcAtt' }],
 		['@nuxtjs/google-fonts', {

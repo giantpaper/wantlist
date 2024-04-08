@@ -1,8 +1,8 @@
 <template>
 	<section v-if="!blok.Hide" v-editable="blok" :class="imgOrientation + ' blok item'">
 		<figure v-if="blok.Image.filename!==''">
-			<img :src="blok.Image.filename + '/m/440x0/' +filters" :alt="blok.Image.alt" :class="imgOrientation + ' mx-auto'"
-				:srcset="blok.Image.filename + '/m/880x0/' +filters+' 2x'"
+			<NuxtImage :src="blok.Image.filename + '/m/880x0/' +filters" :alt="blok.Image.alt" :class="imgOrientation + ' mx-auto'"
+				sizes="300px md:440px"
 				width="440"
 				height="440"
 			/>
