@@ -3,6 +3,9 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
 	ssr: true,
 	head: {
+		htmlAttrs: {
+			lang: 'en'
+		},
 		link: [
 			{ rel: 'icon', type: 'x-icon', href: '~/favicon.svg' },
 		],
