@@ -13,7 +13,7 @@
     "vue-router": "^4.1.6"
   },
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.8",
+    "@tailwindcss/typography": "^0.5.4",
     "@vitejs/plugin-vue": "^6.1.2",
     "autoprefixer": "^10.4.13",
     "node-sass": "^8.0.0",
